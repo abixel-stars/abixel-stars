@@ -25,14 +25,14 @@
   <rect x="40" y="102" width="480" height="28" rx="6" fill="#FFFFFF" opacity="0.08"/>
   <rect x="40" y="102" width="480" height="28" rx="6" fill="url(#bar)"/>
   <text x="532" y="123" class="t" font-size="12" fill="#FFD700">11</text>
-  <text x="40" y="180" class="t" font-size="14" fill="#FFFFFF">F1-DASHBOARD</text>
+  <text x="40" y="180" class="t" font-size="14" fill="#FFFFFF">VALENTINE-SEARCH</text>
   <rect x="40" y="192" width="480" height="28" rx="6" fill="#FFFFFF" opacity="0.08"/>
-  <rect x="40" y="192" width="305" height="28" rx="6" fill="url(#bar)"/>
-  <text x="357" y="213" class="t" font-size="12" fill="#FFD700">7</text>
-  <text x="40" y="270" class="t" font-size="14" fill="#FFFFFF">VALENTINE-SEARCH</text>
+  <rect x="40" y="192" width="436" height="28" rx="6" fill="url(#bar)"/>
+  <text x="488" y="213" class="t" font-size="12" fill="#FFD700">10</text>
+  <text x="40" y="270" class="t" font-size="14" fill="#FFFFFF">F1-DASHBOARD</text>
   <rect x="40" y="282" width="480" height="28" rx="6" fill="#FFFFFF" opacity="0.08"/>
-  <rect x="40" y="282" width="218" height="28" rx="6" fill="url(#bar)"/>
-  <text x="270" y="303" class="t" font-size="12" fill="#FFD700">5</text>
+  <rect x="40" y="282" width="305" height="28" rx="6" fill="url(#bar)"/>
+  <text x="357" y="303" class="t" font-size="12" fill="#FFD700">7</text>
   <text x="40" y="360" class="t" font-size="14" fill="#FFFFFF">NEWS-IMAGE-20261120</text>
   <rect x="40" y="372" width="480" height="28" rx="6" fill="#FFFFFF" opacity="0.08"/>
   <rect x="40" y="372" width="218" height="28" rx="6" fill="url(#bar)"/>

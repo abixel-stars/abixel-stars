@@ -29,22 +29,22 @@
   <rect x="40" y="192" width="480" height="28" rx="6" fill="#FFFFFF" opacity="0.08"/>
   <rect x="40" y="192" width="305" height="28" rx="6" fill="url(#bar)"/>
   <text x="357" y="213" class="t" font-size="12" fill="#FFD700">7</text>
-  <text x="40" y="270" class="t" font-size="14" fill="#FFFFFF">NEWS-IMAGE-20261120</text>
+  <text x="40" y="270" class="t" font-size="14" fill="#FFFFFF">VALENTINE-SEARCH</text>
   <rect x="40" y="282" width="480" height="28" rx="6" fill="#FFFFFF" opacity="0.08"/>
   <rect x="40" y="282" width="218" height="28" rx="6" fill="url(#bar)"/>
   <text x="270" y="303" class="t" font-size="12" fill="#FFD700">5</text>
-  <text x="40" y="360" class="t" font-size="14" fill="#FFFFFF">GTA6</text>
+  <text x="40" y="360" class="t" font-size="14" fill="#FFFFFF">NEWS-IMAGE-20261120</text>
   <rect x="40" y="372" width="480" height="28" rx="6" fill="#FFFFFF" opacity="0.08"/>
   <rect x="40" y="372" width="218" height="28" rx="6" fill="url(#bar)"/>
   <text x="270" y="393" class="t" font-size="12" fill="#FFD700">5</text>
-  <text x="40" y="450" class="t" font-size="14" fill="#FFFFFF">SANDLINE</text>
+  <text x="40" y="450" class="t" font-size="14" fill="#FFFFFF">GTA6</text>
   <rect x="40" y="462" width="480" height="28" rx="6" fill="#FFFFFF" opacity="0.08"/>
   <rect x="40" y="462" width="218" height="28" rx="6" fill="url(#bar)"/>
   <text x="270" y="483" class="t" font-size="12" fill="#FFD700">5</text>
-  <text x="40" y="540" class="t" font-size="14" fill="#FFFFFF">VALENTINE-SEARCH</text>
+  <text x="40" y="540" class="t" font-size="14" fill="#FFFFFF">SANDLINE</text>
   <rect x="40" y="552" width="480" height="28" rx="6" fill="#FFFFFF" opacity="0.08"/>
-  <rect x="40" y="552" width="174" height="28" rx="6" fill="url(#bar)"/>
-  <text x="226" y="573" class="t" font-size="12" fill="#FFD700">4</text>
+  <rect x="40" y="552" width="218" height="28" rx="6" fill="url(#bar)"/>
+  <text x="270" y="573" class="t" font-size="12" fill="#FFD700">5</text>
   <text x="40" y="630" class="t" font-size="14" fill="#FFFFFF">AI-AGENT-LIVING-WORLD</text>
   <rect x="40" y="642" width="480" height="28" rx="6" fill="#FFFFFF" opacity="0.08"/>
   <rect x="40" y="642" width="174" height="28" rx="6" fill="url(#bar)"/>

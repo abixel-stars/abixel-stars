@@ -21,11 +21,11 @@
   <rect x="6" y="6" width="748" height="378" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
   <text x="40" y="56" class="t" font-size="22" fill="#FFD700">PROJECTS</text>
   <text x="720" y="56" text-anchor="end" class="t" font-size="12" fill="#FFFFFF" opacity="0.6">BY COMMITS</text>
-  <text x="40" y="90" class="t" font-size="14" fill="#FFFFFF">F1-DASHBOARD</text>
+  <text x="40" y="90" class="t" font-size="14" fill="#FFFFFF">AI-AGENT-LIVING-WORLD</text>
   <rect x="40" y="102" width="480" height="28" rx="6" fill="#FFFFFF" opacity="0.08"/>
   <rect x="40" y="102" width="480" height="28" rx="6" fill="url(#bar)"/>
   <text x="532" y="123" class="t" font-size="12" fill="#FFD700">7</text>
-  <text x="40" y="180" class="t" font-size="14" fill="#FFFFFF">AI-AGENT-LIVING-WORLD</text>
+  <text x="40" y="180" class="t" font-size="14" fill="#FFFFFF">F1-DASHBOARD</text>
   <rect x="40" y="192" width="480" height="28" rx="6" fill="#FFFFFF" opacity="0.08"/>
   <rect x="40" y="192" width="480" height="28" rx="6" fill="url(#bar)"/>
   <text x="532" y="213" class="t" font-size="12" fill="#FFD700">7</text>

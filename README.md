@@ -11,13 +11,6 @@
   <img src="f1-car.svg?v=5" alt="Max Verstappen's F1 car driving back and forth" width="640" />
 </p>
 
----
-
-<p align="center">
-  <img src="banner-about.svg" width="480" alt="About Me" />
-</p>
-
-<p align="center"><b>I'm Abi, a young front-end dev with a lot of skills.</b></p>
 
 ---
 

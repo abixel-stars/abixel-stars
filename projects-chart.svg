@@ -29,8 +29,8 @@
   <rect x="40" y="192" width="480" height="28" rx="6" fill="#FFFFFF" opacity="0.08"/>
   <rect x="40" y="192" width="480" height="28" rx="6" fill="url(#bar)"/>
   <text x="532" y="213" class="t" font-size="12" fill="#FFD700">7</text>
-  <text x="40" y="270" class="t" font-size="14" fill="#FFFFFF">MY-GIRL-V1.1</text>
+  <text x="40" y="270" class="t" font-size="14" fill="#FFFFFF">VALENTINE-DAY</text>
   <rect x="40" y="282" width="480" height="28" rx="6" fill="#FFFFFF" opacity="0.08"/>
-  <rect x="40" y="282" width="274" height="28" rx="6" fill="url(#bar)"/>
-  <text x="326" y="303" class="t" font-size="12" fill="#FFD700">4</text>
+  <rect x="40" y="282" width="205" height="28" rx="6" fill="url(#bar)"/>
+  <text x="257" y="303" class="t" font-size="12" fill="#FFD700">3</text>
 </svg>
